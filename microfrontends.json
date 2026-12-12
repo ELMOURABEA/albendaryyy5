@@ -1,0 +1,10 @@
+{
+  "$schema": "https://openapi.vercel.sh/microfrontends.json",
+  "applications": {
+    "albendary": {
+      "development": {
+        "fallback": "www.bendaryph.com"
+      }
+    }
+  }
+}
